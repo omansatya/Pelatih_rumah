@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Pelatih Rumah</string>
+  <color name="hero">#FF7A59</color><color name="latar">#FFFFFF</color>
+  <style name="App" parent="android:Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">@color/latar</item><item name="android:colorAccent">#00686B</item>
+    <item name="android:statusBarColor">#C94F30</item><item name="android:navigationBarColor">#2B1020</item>
+  </style>
+</resources>
